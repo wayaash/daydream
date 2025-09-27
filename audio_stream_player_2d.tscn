@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkgxrgj8d1hqt"]
+
+[ext_resource type="AudioStream" uid="uid://mnm1cky7piae" path="res://assets/music/coin.wav" id="1_d2dya"]
+
+[node name="coin" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_d2dya")
+volume_db = 7.73
